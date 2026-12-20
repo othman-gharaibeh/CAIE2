@@ -9,6 +9,6 @@ router.register("posts", PostViewSet)
 urlpatterns = [
     path("posts/get_post/", get_post, name="get_post"),
     path("posts/generate/", generate_post, name="generate_post"),
-    path("posts/<int:post_id>/summarize/", summarize_post_view, name="summarize_post"),
+    path("posts/<int:post_id>/summarize/", summarize_post_veiw, name="summarize_post"),
 ]
 urlpatterns += router.urls
